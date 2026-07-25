@@ -16,6 +16,8 @@ CPU:
         Powersave (800 MHz)
 ```
 
+<img width="672" height="543" alt="memory_mountain" src="https://github.com/user-attachments/assets/fd5e1ae5-d228-4aa3-b4fe-d74a31e8f11d" />
+
 
 
 ## The structure of the repository:
