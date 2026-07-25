@@ -16,7 +16,7 @@ CPU:
         Powersave (800 MHz)
 ```
 
-<img width="672" height="543" alt="memory_mountain" src="https://github.com/user-attachments/assets/fd5e1ae5-d228-4aa3-b4fe-d74a31e8f11d" />
+<img width="671" height="542" alt="memory_mountain" src="https://github.com/user-attachments/assets/b083eadc-cdbc-4de2-8f44-b372fc7c5e05" />
 
 
 
